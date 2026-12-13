@@ -24,3 +24,9 @@ resources, works offline.
 - `index.html` — playable single-file build
 - `main.ts` — TypeScript source of the game logic
 - `LICENSE` — MIT
+
+![make.fun](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)
+![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/kinder629/crystalfall-tactics/rank.svg)
+![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/kinder629/crystalfall-tactics/reward.svg)
+
+Bounty: https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600
