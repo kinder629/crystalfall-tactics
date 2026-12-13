@@ -29,4 +29,4 @@ resources, works offline.
 ![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/kinder629/crystalfall-tactics/rank.svg)
 ![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/kinder629/crystalfall-tactics/reward.svg)
 
-Bounty: https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600
+[Bounty](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
