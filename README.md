@@ -30,3 +30,9 @@ resources, works offline.
 ![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/kinder629/crystalfall-tactics/reward.svg)
 
 [Bounty](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+
+## v2 update
+Full visual overhaul (glowing crystals, hero cards, range rings),
+attack/hit/fireball/heal animations, synthesized WebAudio sound
+effects, and the signature Crystal Resonance mechanic: hold the
+crystals and score kills to charge a screen-wide Crystal Nova.
